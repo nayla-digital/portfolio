@@ -1,0 +1,250 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --brand: #3fc1c9;
+  --accent1: #c2e812;
+  --accent2: #e94e1b;
+  --dark: #0d0d0d;
+  --light: #f7f7f5;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body, .pres { font-family: 'Poppins', sans-serif; }
+
+.pres { width: 100%; background: var(--dark); color: white; }
+
+.slide {
+  width: 100%;
+  padding: 48px 52px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.s-cover {
+  background: var(--dark);
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 52px;
+}
+.cover-tag { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--brand); margin-bottom: 16px; }
+.cover-name { font-family: 'Poppins', sans-serif; font-size: 52px; font-weight: 700; line-height: 1; color: white; letter-spacing: -1px; }
+.cover-name span { color: var(--brand); }
+.cover-title { font-size: 14px; color: rgba(255,255,255,0.5); margin-top: 12px; font-weight: 300; letter-spacing: 1px; }
+.cover-deco { position: absolute; top: 0; right: 0; width: 220px; height: 220px; border-radius: 0 0 0 100%; background: var(--brand); opacity: 0.12; }
+.cover-deco2 { position: absolute; top: 30px; right: 30px; width: 80px; height: 80px; border-radius: 50%; background: var(--accent1); opacity: 0.2; }
+
+.section-label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--brand); margin-bottom: 8px; }
+.slide-title { font-size: 28px; font-weight: 700; color: white; letter-spacing: -0.5px; }
+.slide-title span { color: var(--brand); }
+
+.s-about { background: #111; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+.about-card { background: rgba(63,193,201,0.07); border: 0.5px solid rgba(63,193,201,0.25); border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start; }
+.about-icon { width: 36px; height: 36px; border-radius: 8px; background: var(--brand); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 16px; color: var(--dark); }
+.about-card-title { font-size: 13px; font-weight: 600; color: white; margin-bottom: 4px; }
+.about-card-text { font-size: 12px; color: rgba(255,255,255,0.5); line-height: 1.5; }
+
+.s-market { background: #0a0a0a; }
+.market-headline { font-size: 18px; font-weight: 600; color: var(--accent1); margin: 20px 0 28px; line-height: 1.4; max-width: 560px; }
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.stat-card { background: rgba(255,255,255,0.04); border: 0.5px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 20px 16px; }
+.stat-number { font-size: 32px; font-weight: 700; color: var(--brand); line-height: 1; margin-bottom: 6px; }
+.stat-desc { font-size: 11px; color: rgba(255,255,255,0.45); line-height: 1.5; }
+.stat-source { font-size: 9px; color: rgba(255,255,255,0.2); margin-top: 8px; letter-spacing: 0.5px; }
+
+.s-service { background: #111; }
+.service-desc { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.7; margin: 16px 0 28px; max-width: 580px; }
+.service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.service-item { display: flex; align-items: center; gap: 10px; font-size: 12px; color: rgba(255,255,255,0.75); padding: 10px 14px; background: rgba(255,255,255,0.03); border-radius: 8px; border: 0.5px solid rgba(255,255,255,0.06); }
+.check { color: var(--brand); font-size: 14px; }
+
+.s-cases { background: #0a0a0a; }
+.cases-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+.case-card { background: rgba(255,255,255,0.03); border: 0.5px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 24px; position: relative; overflow: hidden; }
+.case-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; }
+.case-card.teal::before { background: var(--brand); }
+.case-card.lime::before { background: var(--accent1); }
+.case-industry { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 6px; }
+.case-title { font-size: 16px; font-weight: 600; color: white; margin-bottom: 12px; }
+.case-metrics { display: flex; gap: 16px; margin-bottom: 14px; }
+.case-metric-val { font-size: 22px; font-weight: 700; }
+.teal .case-metric-val { color: var(--brand); }
+.lime .case-metric-val { color: var(--accent1); }
+.case-metric-label { font-size: 10px; color: rgba(255,255,255,0.35); letter-spacing: 0.5px; }
+.case-insight { font-size: 11px; color: rgba(255,255,255,0.45); line-height: 1.6; border-top: 0.5px solid rgba(255,255,255,0.06); padding-top: 12px; margin-top: 4px; }
+.insight-label { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.2); margin-bottom: 4px; }
+
+.s-contact { background: var(--dark); text-align: center; padding: 64px 52px; }
+.contact-big { font-size: 42px; font-weight: 700; color: white; letter-spacing: -1px; line-height: 1.1; margin-bottom: 8px; }
+.contact-big span { color: var(--brand); }
+.contact-sub { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 28px; }
+.contact-email { display: inline-block; font-size: 14px; color: var(--dark); background: var(--brand); padding: 12px 28px; border-radius: 40px; font-weight: 600; letter-spacing: 0.3px; }
+.platforms { display: flex; justify-content: center; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.platform-tag { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.3); padding: 4px 12px; border: 0.5px solid rgba(255,255,255,0.1); border-radius: 20px; }
+</style>
+
+<div class="pres">
+
+<div class="slide s-cover">
+  <div class="cover-deco"></div>
+  <div class="cover-deco2"></div>
+  <div class="cover-tag">Paid Media Specialist</div>
+  <div class="cover-name">Nayla<br><span>Laco</span></div>
+  <div class="cover-title">Meta Ads · Google Ads · TikTok · LinkedIn · Snapchat</div>
+</div>
+
+<div class="slide s-about">
+  <div class="section-label">Sobre mí</div>
+  <div class="slide-title">Por qué las marcas <span>me eligen</span></div>
+  <div class="about-grid">
+    <div class="about-card">
+      <div class="about-icon"><i class="ti ti-calendar-stats" aria-hidden="true"></i></div>
+      <div>
+        <div class="about-card-title">+6 años de experiencia</div>
+        <div class="about-card-text">Desarrollando estrategias publicitarias para marcas de todo tipo de industrias</div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="about-icon"><i class="ti ti-building-store" aria-hidden="true"></i></div>
+      <div>
+        <div class="about-card-title">+50 marcas trabajadas</div>
+        <div class="about-card-text">Desde startups hasta empresas consolidadas, en eCommerce y generación de leads</div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="about-icon"><i class="ti ti-chart-arrows" aria-hidden="true"></i></div>
+      <div>
+        <div class="about-card-title">Visión de funnel completo</div>
+        <div class="about-card-text">No solo optimizo plataformas — analizo el embudo completo para que realmente convierta</div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="about-icon"><i class="ti ti-bulb" aria-hidden="true"></i></div>
+      <div>
+        <div class="about-card-title">Criterio creativo probado</div>
+        <div class="about-card-text">Sé qué anuncios funcionan y cuáles no. Desarrollo creatividades ganadoras con base en datos</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="slide s-market">
+  <div class="section-label">El mercado</div>
+  <div class="slide-title">Tu competencia ya invierte en publicidad digital.</div>
+  <div class="market-headline">La pregunta es si lo están haciendo bien.</div>
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-number">$5.20</div>
+      <div class="stat-desc">retorno promedio por cada $1 invertido en publicidad en redes sociales</div>
+      <div class="stat-source">Fuente: SQ Magazine 2026</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">200%</div>
+      <div class="stat-desc">ROI promedio de campañas PPC bien optimizadas en Google y Meta Ads</div>
+      <div class="stat-source">Fuente: WordStream 2025</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">17%</div>
+      <div class="stat-desc">de las ventas online a nivel global se concretan a través de redes sociales</div>
+      <div class="stat-source">Fuente: Sprout Social 2025</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">39%</div>
+      <div class="stat-desc">de los consumidores concretan compras en redes sociales a través de Facebook</div>
+      <div class="stat-source">Fuente: Sprout Social 2025</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">31%</div>
+      <div class="stat-desc">de las empresas puede calcular correctamente su ROI real en publicidad digital</div>
+      <div class="stat-source">Fuente: Swell Country 2024</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">89%</div>
+      <div class="stat-desc">de mejora en ROI en 90 días para empresas con planes de optimización estructurados</div>
+      <div class="stat-source">Fuente: Swell Country 2024</div>
+    </div>
+  </div>
+</div>
+
+<div class="slide s-service">
+  <div class="section-label">El servicio</div>
+  <div class="slide-title">Gestión integral de <span>publicidad digital</span></div>
+  <div class="service-desc">Desde el diagnóstico inicial hasta la optimización continua. Analizamos tu cuenta, tu competencia y tu sitio web para diseñar una estrategia personalizada con objetivos claros y presupuesto bien distribuido.</div>
+  <div class="service-grid">
+    <div class="service-item"><span class="check">✓</span> Planificación estratégica integral</div>
+    <div class="service-item"><span class="check">✓</span> Definición de KPIs según objetivos</div>
+    <div class="service-item"><span class="check">✓</span> Armado y segmentación de audiencias</div>
+    <div class="service-item"><span class="check">✓</span> Sugerencias de mejora web / landing</div>
+    <div class="service-item"><span class="check">✓</span> Desarrollo de copys para los anuncios</div>
+    <div class="service-item"><span class="check">✓</span> Implementación de campañas</div>
+    <div class="service-item"><span class="check">✓</span> Seguimiento y optimización continua</div>
+    <div class="service-item"><span class="check">✓</span> Reportes de resultados</div>
+  </div>
+</div>
+
+<div class="slide s-cases">
+  <div class="section-label">Casos de éxito</div>
+  <div class="slide-title">Resultados <span>reales</span></div>
+  <div class="cases-grid">
+    <div class="case-card teal">
+      <div class="case-industry">Wellness · Suplementos · Argentina</div>
+      <div class="case-title">eCommerce de suplementos</div>
+      <div class="case-metrics">
+        <div class="case-metric">
+          <div class="case-metric-val">8x</div>
+          <div class="case-metric-label">ROAS</div>
+        </div>
+        <div class="case-metric">
+          <div class="case-metric-val">$10M</div>
+          <div class="case-metric-label">Facturación mensual</div>
+        </div>
+        <div class="case-metric">
+          <div class="case-metric-val">$1.5M</div>
+          <div class="case-metric-label">Inversión mensual</div>
+        </div>
+      </div>
+      <div class="insight-label">Insight clave</div>
+      <div class="case-insight">El volumen de ventas no estaba limitado por el presupuesto, sino por la falta de estructura y creatividades que realmente convertían.</div>
+    </div>
+    <div class="case-card lime">
+      <div class="case-industry">Regalos & Memorias · Álbum de Fotos · Argentina</div>
+      <div class="case-title">eCommerce de álbumes de fotos</div>
+      <div class="case-metrics">
+        <div class="case-metric">
+          <div class="case-metric-val">6x</div>
+          <div class="case-metric-label">ROAS</div>
+        </div>
+        <div class="case-metric">
+          <div class="case-metric-val">$25M</div>
+          <div class="case-metric-label">Facturación mensual</div>
+        </div>
+        <div class="case-metric">
+          <div class="case-metric-val">$4M</div>
+          <div class="case-metric-label">Inversión mensual</div>
+        </div>
+      </div>
+      <div class="insight-label">Insight clave</div>
+      <div class="case-insight">La palanca de crecimiento fue reconstruir la base y testear creatividades de forma sistemática hasta encontrar los ángulos ganadores.</div>
+    </div>
+  </div>
+</div>
+
+<div class="slide s-contact">
+  <div class="contact-big">¿Trabajamos<br><span>juntos?</span></div>
+  <div class="contact-sub">Agendá una llamada gratuita de diagnóstico</div>
+  <div class="contact-email">naylalaco@gmail.com</div>
+  <div class="platforms">
+    <span class="platform-tag">Meta Ads</span>
+    <span class="platform-tag">Google Ads</span>
+    <span class="platform-tag">TikTok Ads</span>
+    <span class="platform-tag">LinkedIn Ads</span>
+    <span class="platform-tag">Snapchat</span>
+  </div>
+</div>
+
+</div>
